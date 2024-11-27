@@ -3,13 +3,13 @@ KAFKA :
 Learning : 
 
 Linkedin -> first go throw some simple pics and diagrams to understand the lite
-https://javatechonline.com/how-to-work-with-apache-kafka-in-spring-boot/
+* https://javatechonline.com/how-to-work-with-apache-kafka-in-spring-boot/
 Javatpoint -> complete theory 
-https://www.baeldung.com/apache-kafka 
-https://www.baeldung.com/spring-kafka
-https://developer.confluent.io/get-started/spring-boot/#prerequisites
-https://medium.com/@abhishekranjandev/a-comprehensive-guide-to-integrating-kafka-in-a-spring-boot-application-a4b912aee62e
-https://hilla.dev/blog/full-stack-reactive-kafka-spring-boot-application-tutorial/
+* https://www.baeldung.com/apache-kafka 
+* https://www.baeldung.com/spring-kafka
+* https://developer.confluent.io/get-started/spring-boot/#prerequisites
+* https://medium.com/@abhishekranjandev/a-comprehensive-guide-to-integrating-kafka-in-a-spring-boot-application-a4b912aee62e
+* https://hilla.dev/blog/full-stack-reactive-kafka-spring-boot-application-tutorial/
 
 Kafka Practice for producer , Consumer 
 Kafka Interview qns and programs 
