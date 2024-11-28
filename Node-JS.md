@@ -106,6 +106,19 @@ helmet -> its used to set the response headers to avoid from the attacks
 compression -> its used to compress the data size of the responses 
 morgan -> its used to log the console logs in the files and uses a filestream in it 
 https -> to make the secure connections and when we create we need to use key file and cert file (NOTE : mostly this work will be done by web servers where we are deploying our application. That will take care of cert and key. we developed a code as http only)
+
+
+Testing : 
+mocha --> this dependency is used to add the test cases and run it 
+chai --> this dependency is used to validate the results with expectation and actual 
+sinon --> this dependency is used to stubb the object and its methods. Basically to mock the object methods and its returns 
+
+in test cases if we are expecting .to.throw() and from the existing methods we should use .bind when we are calling the actual method in test cases 
+
+----------------
+
+ "type": "module" in package.json will give the latest module features 
+ 
 To setup a SSL and TLS cert on the app : 
 
 
